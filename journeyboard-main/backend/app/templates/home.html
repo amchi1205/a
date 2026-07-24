@@ -1,0 +1,62 @@
+<!-- templates/home.html -->
+{% extends "base.html" %}
+
+{% block content %}
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow">Crowd-sourced travel planning</p>
+    <h1>Plan your next trip around real local favorites.</h1>
+    <p>Find hidden gems, save ideas into trips, and discover places that feel authentic.</p>
+
+    <form class="search-box">
+      <input type="text" placeholder="Search destinations or experiences" />
+      <button type="submit">Search</button>
+    </form>
+  </div>
+
+  <div class="hero-panel">
+    <h3>Popular this week</h3>
+    <ul>
+      <li>Scenic coastal walks</li>
+      <li>Weekend food markets</li>
+      <li>Hidden viewpoints</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-heading">
+    <h2>Featured Experiences</h2>
+    <a href="/search">View all</a>
+  </div>
+
+  <div class="card-grid">
+    <article class="card">
+      <h3>Sunset Harbor Trail</h3>
+      <p>Coastal walk with cafés and photo stops.</p>
+    </article>
+    <article class="card">
+      <h3>Old Town Food Crawl</h3>
+      <p>Local favorites and hidden street food gems.</p>
+    </article>
+    <article class="card">
+      <h3>Mountain View Picnic</h3>
+      <p>A relaxing day trip with scenic overlooks.</p>
+    </article>
+  </div>
+</section>
+
+<section class="section map-section">
+  <div class="section-heading">
+    <h2>Explore on the map</h2>
+    <a href="/search">Open search</a>
+  </div>
+
+  <div class="map-preview">
+    <div class="map-placeholder">
+      <p>Map preview area</p>
+      <span>Markers for recommended experiences will appear here</span>
+    </div>
+  </div>
+</section>
+{% endblock %}

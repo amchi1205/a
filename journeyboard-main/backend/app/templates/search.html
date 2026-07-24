@@ -1,0 +1,81 @@
+<!-- templates/search.html -->
+{% extends "base.html" %}
+
+{% block content %}
+<section class="search-page">
+  <div class="search-hero">
+    <h1>Search Experiences</h1>
+    <p>Filter by location, category, or rating to find the right trip idea.</p>
+
+    <form class="search-box">
+      <input type="text" placeholder="Keyword or city" />
+      <button type="submit">Search</button>
+    </form>
+  </div>
+
+  <div class="search-layout">
+    <aside class="filters">
+      <h3>Filters</h3>
+      <div class="filter-group">
+        <label>Location</label>
+        <select>
+          <option>Any city</option>
+          <option>Seattle</option>
+          <option>Portland</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label>Rating</label>
+        <select>
+          <option>Any rating</option>
+          <option>4+ stars</option>
+          <option>5 stars</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label>Category</label>
+        <select>
+          <option>Any type</option>
+          <option>Food</option>
+          <option>Outdoor</option>
+          <option>Culture</option>
+        </select>
+      </div>
+    </aside>
+
+    <section class="results">
+      <div class="section-heading">
+        <h2>Matching Results</h2>
+        <span>3 places found</span>
+      </div>
+
+      <div class="result-list">
+        <article class="result-card">
+          <h3>Riverfront Morning Market</h3>
+          <p>Local vendors, coffee, and quick walking routes.</p>
+          <div class="chip-row">
+            <span class="chip">Food</span>
+            <span class="chip">4.8</span>
+          </div>
+        </article>
+        <article class="result-card">
+          <h3>Hidden Garden Walk</h3>
+          <p>Quiet paths, public art, and peaceful photo spots.</p>
+          <div class="chip-row">
+            <span class="chip">Outdoor</span>
+            <span class="chip">4.6</span>
+          </div>
+        </article>
+        <article class="result-card">
+          <h3>Historic Street Tour</h3>
+          <p>Architecture highlights and small local cafés.</p>
+          <div class="chip-row">
+            <span class="chip">Culture</span>
+            <span class="chip">4.9</span>
+          </div>
+        </article>
+      </div>
+    </section>
+  </div>
+</section>
+{% endblock %}
